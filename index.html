@@ -400,7 +400,7 @@ footer{padding:60px 5% 32px;border-top:1px solid rgba(255,255,255,.06);margin-to
       <h2 class="section-title">Start Free. Stay Because<br>It Actually Works.</h2>
       <p class="section-sub">No credit card required to start. No hidden fees. Cancel anytime.</p>
     </div>
-    <div class="pricing-grid">
+    <div class="pricing-grid" style="grid-template-columns:repeat(2,1fr);max-width:820px;margin-left:auto;margin-right:auto">
       <!-- Free Trial -->
       <div class="plan reveal">
         <div class="plan-name">🌿 Free Trial</div>
@@ -416,38 +416,23 @@ footer{padding:60px 5% 32px;border-top:1px solid rgba(255,255,255,.06);margin-to
         </ul>
         <a href="https://mindforia.com/platform?register=true" class="plan-btn plan-btn-primary">Start Free — No Card Needed</a>
       </div>
-      <!-- Basic -->
-      <div class="plan featured reveal" style="transition-delay:.15s">
-        <div class="plan-badge">⚡ MOST POPULAR ⚡</div>
-        <div class="plan-name" style="color:#fff;margin-top:12px">⚡ Basic</div>
-        <div class="plan-price" style="background:linear-gradient(135deg,var(--cyan),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent">$9</div>
-        <div class="plan-period">per month · cancel anytime</div>
-        <hr class="plan-divider">
-        <ul class="plan-features">
-          <li>1,000 chat credits / month</li>
-          <li>50 memory facts</li>
-          <li>75 episodic memories</li>
-          <li>All platform tools</li>
-          <li>Customer support</li>
-          <li>Ad-free</li>
-          <li>Unlimited files</li>
-        </ul>
-        <button onclick="startCheckout('basic')" class="plan-btn plan-btn-primary" id="btn-basic">Upgrade to Basic →</button>
-      </div>
       <!-- Pro -->
-      <div class="plan reveal" style="transition-delay:.3s">
-        <div class="plan-name">🚀 Pro</div>
+      <div class="plan featured reveal" style="transition-delay:.15s">
+        <div class="plan-badge">🚀 PRO 🚀</div>
+        <div class="plan-name" style="color:#fff;margin-top:12px">🚀 Pro</div>
         <div class="plan-price">$18<span>/mo</span></div>
         <div class="plan-period">per month · cancel anytime</div>
         <hr class="plan-divider">
         <ul class="plan-features">
           <li>Unlimited chat</li>
-          <li>200 memory facts</li>
-          <li>250 episodic memories</li>
+          <li>Unlimited voice</li>
+          <li>Unlimited memory facts</li>
+          <li>Unlimited episodic memories</li>
+          <li>Unlimited files</li>
           <li>Ad-free</li>
           <li>Customer support</li>
         </ul>
-        <button onclick="startCheckout('pro')" class="plan-btn plan-btn-outline" id="btn-pro">Upgrade to Pro →</button>
+        <button onclick="startCheckout('pro')" class="plan-btn plan-btn-primary" id="btn-pro">Upgrade to Pro →</button>
       </div>
     </div>
     <p class="free-note reveal">Start with a <span>14-day free trial</span> — no credit card needed. Upgrade or cancel anytime.</p>
